@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel JeffersonFF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎯 Panel JeffersonFF</h1>
+        <p>Generador de Sensibilidad Free Fire</p>
+        <p>Creado por JeffersonFF</p>
+    </header>
+
+    <main class="panel">
+
+        <h2>Selecciona tu dispositivo</h2>
+
+        <select id="dispositivo">
+            <option>Android</option>
+            <option>iPhone (iOS)</option>
+            <option>iPad</option>
+            <option>Tablet Android</option>
+            <option>PC / Emulador</option>
+        </select>
+
+        <button onclick="generarSensi()">
+            Generar Sensibilidad
+        </button>
+
+        <div id="resultado">
+            <h3>Configuración</h3>
+
+            <p>General: <span id="general">-</span></p>
+            <p>Punto Rojo: <span id="rojo">-</span></p>
+            <p>Mira 2X: <span id="mira2x">-</span></p>
+            <p>Mira 4X: <span id="mira4x">-</span></p>
+            <p>Franco Tirador: <span id="franco">-</span></p>
+            <p>Cámara 360: <span id="camara">-</span></p>
+            <p>Botón de Disparo: <span id="boton">-</span></p>
+            <p>DPI: <span id="dpi">-</span></p>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

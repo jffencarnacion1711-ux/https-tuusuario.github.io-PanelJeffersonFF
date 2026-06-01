@@ -1,0 +1,32 @@
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    margin:0;
+}
+
+header{
+    padding:20px;
+    background:#111827;
+}
+
+.panel{
+    margin:30px auto;
+    max-width:500px;
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#resultado{
+    margin-top:20px;
+}
